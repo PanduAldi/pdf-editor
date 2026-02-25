@@ -1,0 +1,5 @@
+{
+  "name": "PDF Editor",
+  "description": "A professional-grade PDF editor allowing users to upload documents, insert text and images with drag-and-drop precision, and download the modified files using client-side processing.",
+  "requestFramePermissions": []
+}
